@@ -1,0 +1,14 @@
+# Ambiente virtual — nunca sobe pro GitHub
+venv/
+
+# Arquivos Excel com dados reais — privacidade!
+*.xlsx
+*.xls
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
